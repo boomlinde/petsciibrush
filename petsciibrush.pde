@@ -120,8 +120,10 @@ void drawCharPalette(){
         image(asciiFont[int(' ')],768+16*i,416,16,16);
     } else if(i>name.length())
         image(asciiFont[int(' ')],768+16*i,416,16,16);
-  if(downCount<=0)
+  if(downCount<=0) {
     type("                ",752,484);
+    noLoop();
+  }
 }
 
 void mousePressed(){
@@ -185,6 +187,7 @@ void mouseCheck(){
       else if(mouseButton==RIGHT)
         colorBrush=false;
   }
+  loop();
 }
 
 void loadAscii(){
