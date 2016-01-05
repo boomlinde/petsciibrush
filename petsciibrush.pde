@@ -54,6 +54,7 @@ void keyTyped() {
       name=name.substring(0,name.length()-1);
     if(key==ENTER)
       nameFieldMarked=false;
+    loop();
   }
 }
 
